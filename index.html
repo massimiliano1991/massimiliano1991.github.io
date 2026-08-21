@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="it">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vera</title>
+<style>
+  html,body{margin:0;height:100%;background:#12100e;color:#f2ece3;
+    font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+  .c{height:100%;display:flex;align-items:center;justify-content:center;padding:28px;
+    box-sizing:border-box;text-align:center;color:#b8ada0}
+</style>
+<div class="c"><p>un momento…</p></div>
+<script>
+// La porta vive in /vera/. Questa radice esiste per UNA ragione misurata [g1213]:
+// il gateway SMS rifiuta un indirizzo che contiene un PERCORSO
+// ("Links aren't allowed in SMS"), e accetta il dominio nudo — provato al ferro,
+// 155 sat il prezzo, sei forme testate. Senza questa pagina non c'e' nessun modo
+// di far arrivare l'indirizzo a un telefono che non e' gia' davanti a me.
+// Il frammento (che PORTA IL SEGRETO) va inoltrato a mano: un redirect lo perde.
+location.replace("/vera/" + (location.hash || ""));
+</script>
+</html>
